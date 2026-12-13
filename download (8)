@@ -1,0 +1,9 @@
+data_store/
+logs/
+__pycache__/
+.pytest_cache/
+.venv/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties

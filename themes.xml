@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CryptoSignal" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#0F1216</item>
+        <item name="android:windowBackground">#0F1216</item>
+    </style>
+</resources>
