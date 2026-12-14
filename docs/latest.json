@@ -1,0 +1,108 @@
+{
+  "generated_at_utc": "2026-12-14 15:12:51Z",
+  "horizon": "12h",
+  "note": "Analysis output for information only. Not a trading instruction.",
+  "track_record": {
+    "headline": "LONG: no evaluated signals yet. SHORT: no evaluated signals yet.",
+    "recent": [],
+    "note": "Each signal is judged over the 12-hour horizon. Flat moves are neither hits nor misses."
+  },
+  "pairs": [
+    {
+      "pair": "BTCUSDT",
+      "decision": "WAIT",
+      "reason": "4H data missing or too short.",
+      "price": null,
+      "price_ts": "",
+      "bullish": null,
+      "bearish": null,
+      "sideways": null,
+      "data_status": "Missing",
+      "warnings": 1
+    },
+    {
+      "pair": "ETHUSDT",
+      "decision": "WAIT",
+      "reason": "4H data missing or too short.",
+      "price": null,
+      "price_ts": "",
+      "bullish": null,
+      "bearish": null,
+      "sideways": null,
+      "data_status": "Missing",
+      "warnings": 1
+    },
+    {
+      "pair": "XRPUSDT",
+      "decision": "WAIT",
+      "reason": "4H data missing or too short.",
+      "price": null,
+      "price_ts": "",
+      "bullish": null,
+      "bearish": null,
+      "sideways": null,
+      "data_status": "Missing",
+      "warnings": 1
+    },
+    {
+      "pair": "ADAUSDT",
+      "decision": "WAIT",
+      "reason": "4H data missing or too short.",
+      "price": null,
+      "price_ts": "",
+      "bullish": null,
+      "bearish": null,
+      "sideways": null,
+      "data_status": "Missing",
+      "warnings": 1
+    },
+    {
+      "pair": "LINKUSDT",
+      "decision": "WAIT",
+      "reason": "4H data missing or too short.",
+      "price": null,
+      "price_ts": "",
+      "bullish": null,
+      "bearish": null,
+      "sideways": null,
+      "data_status": "Missing",
+      "warnings": 1
+    },
+    {
+      "pair": "SOLUSDT",
+      "decision": "WAIT",
+      "reason": "4H data missing or too short.",
+      "price": null,
+      "price_ts": "",
+      "bullish": null,
+      "bearish": null,
+      "sideways": null,
+      "data_status": "Missing",
+      "warnings": 1
+    },
+    {
+      "pair": "LTCUSDT",
+      "decision": "WAIT",
+      "reason": "4H data missing or too short.",
+      "price": null,
+      "price_ts": "",
+      "bullish": null,
+      "bearish": null,
+      "sideways": null,
+      "data_status": "Missing",
+      "warnings": 1
+    },
+    {
+      "pair": "XLMUSDT",
+      "decision": "WAIT",
+      "reason": "4H data missing or too short.",
+      "price": null,
+      "price_ts": "",
+      "bullish": null,
+      "bearish": null,
+      "sideways": null,
+      "data_status": "Missing",
+      "warnings": 1
+    }
+  ]
+}
