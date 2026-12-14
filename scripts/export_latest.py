@@ -58,7 +58,11 @@ def export(out_path: Path, db_path: Path, sync: bool = True, log_path: Path | No
     now = datetime.now(timezone.utc).replace(tzinfo=None)
     cfg = AnalysisConfig.load()
     if sync:
-        sync_all(db_path, now)
+        results = sync_all(db_path, now)
+        for r in results:
+            print(f"sync {r.pair:10} {r.timeframe:4} {r.status}: {r.message}")
+        if results and all(r.status == "Error" for r in results):
+            print("WARNING: every Binance request failed. Latest data could not be fetched.")
     db = Database(db_path)
     try:
         analyses = {pair: analyse_pair(db, pair, cfg, now) for pair in PAIRS}
